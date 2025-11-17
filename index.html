@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shams IT Solutions - Professional IT services and solutions for your business">
+    <title>Shams IT Solutions - Free Corporate HTML Template</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #4a5fc1;
+            --dark-bg: #2c3e50;
+            --light-bg: #ecf0f1;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .cta-button {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 4rem 0;
+            color: var(--white);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-image {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+
+        .demo-button {
+            background: var(--white);
+            color: var(--primary-color);
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .demo-button:hover {
+            transform: scale(1.05);
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .about h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+            align-items: center;
+        }
+
+        .about-text {
+            color: var(--text-light);
+        }
+
+        .about-text h3 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .about-image {
+            width: 100%;
+            background: var(--light-bg);
+            padding: 1rem;
+            border-radius: 10px;
+            aspect-ratio: 1;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 5rem 0;
+            background: var(--light-bg);
+        }
+
+        .team h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .team-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .team-member {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+
+        .team-avatar {
+            width: 150px;
+            height: 150px;
+            background: var(--light-bg);
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+        }
+
+        .team-name {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 0.5rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 0;
+            background: var(--dark-bg);
+            color: var(--white);
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .services-subtitle {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: rgba(255,255,255,0.8);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: rgba(255,255,255,0.8);
+            line-height: 1.8;
+        }
+
+        .learn-more {
+            background: var(--white);
+            color: var(--text-dark);
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: transform 0.3s;
+        }
+
+        .learn-more:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Blog Section */
+        .blog {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .blog h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        .blog h3,p{
+            color: white;
+        }
+
+        .blog-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .blog-card {
+            background: var(--light-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: var(--text-light);
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-bg);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .social-icon:hover {
+            background: var(--primary-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content,
+            .about-content,
+            .team-grid,
+            .services-grid,
+            .blog-grid,
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Shams IT Solutions</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="cta-button">Get Started</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Shams IT Solutions</h1>
+                    <p>A top-notch IT solutions provider for both personal and commercial needs developed by professionals at Shams IT. This template is entirely standards-compliant.</p>
+                    <a href="#demo" class="demo-button">Live Demo</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/front page.jpg">
+                    <p style="font-size: 3rem;">💻</p>
+                    <p>Perfect Lighthouse Score<br>95+ Performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>We are a top notch placeholder text dedicated to make your vision comes to life! Of course this comes with no limitations.</h3>
+                    <p>Shams IT Solutions is a full-service IT company dedicated to providing cutting-edge technology solutions for businesses of all sizes. Our team of experienced professionals works tirelessly to ensure your business stays ahead in the digital age.</p>
+                    <p>We project can range from what is a good for a completely secure IT practice and we ensure that can use cutting-edge technology or a web solution, this is where you will find what you are looking for.</p>
+                    <p>Let's promote together! We value all quality products and projects, and we think this could possibly come together to help deliver benefit, to us and to your company too. Our projects can also generate some additional revenue as a support for your business.</p>
+                </div>
+                <div class="about-images">
+                    <img src="images/about us 1.png"class="about-image"></div>
+                    <img src="images/about 2.jpg" class="about-image"></div>
+                    <img src="images/about 3.png" class="about-image"></div>
+                    <img src="images/about4.png" class="about-image"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <h2>Our team</h2>
+            <p class="team-subtitle">Meet our team of skilled experts combining experience with energy creating an unbeatable balance with an eye on excellence!</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar">👨‍💼</div>
+                    <span class="team-name">Ahmed</span>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">👨‍💻</div>
+                    <span class="team-name">Isha</span>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">👨‍🔧</div>
+                    <span class="team-name">Armaan</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Services</h2>
+            <p class="services-subtitle">SEO is our range of activities involving our qualified experts working systematically and efficiently to bring out effective results for our trusted clients & prospects worldwide</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Web Design</h3>
+                    <p>Using the latest SEO strategy tools and digital insights that suit your needs in which modern-day businesses must adopt in order to survive the new normal of digital marketing.</p>
+                    <a href="#" class="learn-more">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Data Analytics</h3>
+                    <p>Pulling through the intricate levels of digital insights that leverage data-driven strategies to maximize results and transform your digital presence in your niche.</p>
+                    <a href="#" class="learn-more">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Brand Identity</h3>
+                    <p>Diving into with the dynamic levels of brand insights that set your eyes on visually stunning and highly effective branding that communicates value.</p>
+                    <a href="#" class="learn-more">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2>Blogs</h2>
+            <p class="blog-subtitle">Stay up-to-date with our latest insights, tips, and tricks in the world of technology and discover new ways to boost your business performance in the digital age.</p>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/IT in 2025.jpg">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Latest IT Trends 2025</h3>
+                        <p>Discover the cutting-edge technologies shaping the future of business.</p>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/cloud solutions.webp">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Cloud Solutions Guide</h3>
+                        <p>Everything you need to know about migrating to the cloud.</p>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/cyber security.jpg">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Cybersecurity Best Practices</h3>
+                        <p>Protect your business with our comprehensive security strategies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Shams IT Solutions</h3>
+                    <p>Your trusted partner in digital transformation and IT excellence.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                        <a href="#" class="social-icon">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Data Analytics</a></li>
+                        <li><a href="#">Brand Identity</a></li>
+                        <li><a href="#">IT Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>📧 shamshadcrescent@gmail.com</li>
+                        <li>📱 +966 534920924</li>
+                        <li>📍 Riyadh, Saudi Arabia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shams IT Solutions. All rights reserved. | No JS, Almost Perfect Lighthouse Score</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
